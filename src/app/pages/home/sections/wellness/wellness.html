@@ -1,0 +1,43 @@
+<div class="wellness-main">
+  <div class="section-header">
+    <h2>Medical & Wellness Products</h2>
+    <p>Free Shipping on Orders Over $59 or with Your First Purchase</p>
+  </div>
+  <nz-tabs>
+    <nz-tab nzTitle="Popular Items">
+      <div nz-row>
+        @for (item of data; track item){
+        <div nz-col nzXs="24" nzMd="8" nzLg="6" class="px-3">
+          <app-wellness-box [title]="item.title" [price]="item.price" [src]="item.src">
+          </app-wellness-box>
+        </div>
+        }
+      </div>
+    </nz-tab>
+    <nz-tab nzTitle="Top Rated">
+      <div nz-row>
+        @for (item of data; track item){
+        <div nz-col nzXs="24" nzMd="8" nzLg="6" class="px-3">
+          <app-wellness-box [title]="item.title" [price]="item.price" [src]="item.src">
+          </app-wellness-box>
+        </div>
+        }
+      </div>
+    </nz-tab>
+    <nz-tab nzTitle="Trending Items">
+      <div nz-row>
+        @for (item of data; track item){
+        <div nz-col nzXs="24" nzMd="8" nzLg="6" class="px-3">
+          <app-wellness-box [title]="item.title" [price]="item.price" [src]="item.src">
+          </app-wellness-box>
+        </div>
+        }
+      </div>
+    </nz-tab>
+  </nz-tabs>
+  <div class="text-center mt-6">
+    <button class="figtree-font rounded-md bg-primary text-sm font-medium text-white shadow-xs">
+      VIEW MORE
+    </button>
+  </div>
+</div>

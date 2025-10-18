@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap');
+
+$primary: #1DA7FB;
+$white: #ffffff;
+$black: #000000;
+$blackSecondary: #1A1A1A;
+$secondary: #353639;
+$borderColor: #D9D9D9;
+$soraFont: "Sora", sans-serif;
+$FigtreeFont: "Figtree", sans-serif;
+$bgFooter: #1d1d1d;
+$textColor: #636778;
+
+// Responsive breakpoints
+$screen-xs-max: 480px;
+// Extra small devices
+$screen-sm-max: 575px;
+// Small tablets (portrait view)
+$screen-md-max: 767px;
+// Tablets and small desktops
+$screen-lg-max: 991px;
+// Semi Large tablets and desktops
+$screen-xl-max: 1199px;
+// Large tablets and desktops
+$screen-xxl-max: 1399;
+// Large tablets and desktops
+
+
+
+@mixin xs {
+  @media (max-width: #{$screen-xs-max}) {
+    @content;
+  }
+}
+// Small devices
+@mixin sm {
+  @media (max-width: #{$screen-sm-max}) {
+    @content;
+  }
+}
+// Medium devices
+@mixin md {
+  @media (max-width: #{$screen-md-max}) {
+    @content;
+  }
+}
+// Semi Large devices
+@mixin lg {
+  @media (max-width: #{$screen-lg-max}) {
+    @content;
+  }
+}
+// large devices
+@mixin xl {
+  @media (max-width: #{$screen-xl-max}) {
+    @content;
+  }
+}
+// xxl devices
+@mixin xxl {
+  @media (max-width: #{$screen-xxl-max}) {
+    @content;
+  }
+}

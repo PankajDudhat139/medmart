@@ -1,0 +1,11 @@
+<nz-collapse>
+  <nz-collapse-panel #p nzHeader="{{title}}" nzCollapsible="header">
+    <ng-template #expandedIcon let-active>
+      {{ active }}
+      <nz-icon [nzType]="p.nzActive ? 'minus' : 'plus'" nzTheme="outline" class="ant-collapse-arrow" />
+    </ng-template>
+    <p style="margin:0;">
+      {{ description }}
+    </p>
+  </nz-collapse-panel>
+</nz-collapse>
